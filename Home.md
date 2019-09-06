@@ -1,0 +1,1 @@
+Welcome to the Spyro-Reignited-Trilogy-Asset-Replacement wiki!
