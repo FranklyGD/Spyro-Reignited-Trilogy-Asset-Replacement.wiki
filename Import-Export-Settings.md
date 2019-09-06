@@ -13,6 +13,8 @@
         - Tangent Space: Enabled
 * Unreal FBX Importer
     - Mesh
+        - Skeletal Mesh: Enabled
+        - Import Mesh: Enabled
         - Normal Import Method: Normals and Tangents
     - Transform
         - Import Uniform Scale: 1.0
@@ -20,5 +22,8 @@
         - Convert Scene: Enabled
         - Force Front XAxis: Disabled
         - Convert Scene Unit: Disabled
+    - Material
+        - Import Materials: Enabled
+        - Import Textures: Enabled
 
 If there are settings that don't seem to really affect the output, please let us know and we will update it.
