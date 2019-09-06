@@ -19,3 +19,7 @@ where `assetlist.txt` would be used to pack the files back. You still need to mi
 - Find: `^(.*)Falcon`  
 - Replace: `..\..\..\Falcon`
 - Replace all
+
+Run `pack.cmd`, a file `pakchunk3-WindowsNoEditor.pak` should be generated in the folder. If the size of the file shows to have 1 Kb, then it most likely didn't work and you must check your `assetlist.txt` and go over what went wrong.
+
+Next Step: [Verifying and Applying the Mod](Verifying and Applying the Mod)
