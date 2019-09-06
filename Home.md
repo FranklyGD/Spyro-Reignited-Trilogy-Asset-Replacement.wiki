@@ -1,1 +1,13 @@
-Welcome to the Spyro-Reignited-Trilogy-Asset-Replacement wiki!
+# Resource Modding (Replacement) in Reignited Trilogy PC
+
+This is in no way in shape or form used to cheat achievements. Since there is no other aspect of competition in the game (such as multiplayer) you may be safe to mod your copy of the game. *However uploaded speed-runs of your game may be invalidated due to some aspects of modding.*
+
+Requirements:
+* A copy of Spyro Reignited Trilogy
+* Unreal Engine 4.19.X
+* Some of the simple `.bat`/`.cmd` provided in the repo
+* [Umodel Viewer/Explorer](https://www.gildor.org/en/projects/umodel) [Github](https://github.com/gildor2/UModel)
+
+If you meet those requirements, you may proceed on to making mods!
+
+Next Step: Creating the Mod in Unreal Engine Editor
