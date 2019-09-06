@@ -6,7 +6,7 @@ Requirements:
 * A copy of Spyro Reignited Trilogy
 * Unreal Engine 4.19.X
 * Some of the simple `.bat`/`.cmd` provided in the repo
-* [Umodel Viewer/Explorer](https://www.gildor.org/en/projects/umodel) [Github](https://github.com/gildor2/UModel)
+* [Umodel Viewer/Explorer](https://www.gildor.org/en/projects/umodel) - [Github](https://github.com/gildor2/UModel)
 
 If you meet those requirements, you may proceed on to making mods!
 
