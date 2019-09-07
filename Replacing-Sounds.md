@@ -3,7 +3,7 @@
 * Extracted pakchunk0-WindowsNoEditor.pak
 * A player that play .wem or .ogg sounds (Foobar 2000 with [vgmstream](https://github.com/losnoco/vgmstream) is recommended)
 * [Audiokinetic Wwise](https://www.audiokinetic.com/download/)
-* [.BNK extractor - bnkextr.exe](https://github.com/eXpl0it3r/bnkextr/releases)
+* [.BNK extractor - bnkextr.exe](https://github.com/eXpl0it3r/bnkextr/releases) (optional)
 
 
 
