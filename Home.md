@@ -5,6 +5,8 @@ What is possible when attempting to mod the game:
 * Materials
 * Static Mesh
 * Skeleton Mesh
+* Levels
+* Sounds
 
 This is in no way in shape or form used to cheat achievements. Since there is no other aspect of competition in the game (such as multiplayer) you may be safe to mod your copy of the game. *However uploaded speed-runs of your game may be invalidated due to some aspects of modding.*
 
