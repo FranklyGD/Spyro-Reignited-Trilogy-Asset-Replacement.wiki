@@ -1,3 +1,9 @@
+* 3ds Max 2019 PSK Importer ([Download Here](https://www.gildor.org/projects/unactorx))
+    - Settings
+        - Default (You don't need to change anything)
+* 3ds Max 2019 FBX Exporter
+    - Settings
+        - Default (You don't need to change anything)
 * Mesh/Armature [Blender] (Only Root Object)
     - Position: Origin (0.0 XYZ)
     - Scale: Unscaled (1.0 XYZ)
