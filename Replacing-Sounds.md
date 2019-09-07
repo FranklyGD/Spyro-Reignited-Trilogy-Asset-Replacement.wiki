@@ -36,5 +36,5 @@ Use Audiokinetic Wwise to convert your sound file back to .wem format.
 
 ## Replacing the sounds
 Open the .bnk file you want to change sounds using Wwiseutils.
-Select the sound you want to replace and click replace button, select the .wem file you just converted. After you finished  replacing all the sounds, click Save to save it as .bnk file. [Now create the pak file](https://github.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/wiki/Creating-the-Pack-File)
+Select the sound you want to replace and click replace button, select the .wem file you just converted. After you finished  replacing all the sounds, click Save to save it as .bnk file. [Now create the pak file](https://github.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/wiki/Creating-the-Pak-File)
 ![](https://github.com/hpxro7/wwiseutil/raw/master/assets/screenshot.PNG?raw=true)
