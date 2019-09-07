@@ -24,10 +24,12 @@ extracting .bnk files doesn't yield file names so you have to listen and find th
 
 ## How to listen sound files you just extracted:
 * Use Foobar 2000 with vgmstream to eliminate the need to convert .wem files to .ogg
+or
 * Use wem2ogg and revorb to convert .wem to .ogg than use a player that supports .ogg
 
 ## Converting your sounds back to .wem format for import
 Guide will be added but for now:
+
 Use Audiokinetic Wwise to convert your sound file back to .wem format.
 
 
