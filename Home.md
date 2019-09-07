@@ -10,4 +10,4 @@ Requirements:
 
 If you meet those requirements, you may proceed on to making mods!
 
-Next Step: [Creating the Mod in Unreal Engine Editor](Replicating-the-Game-Structure-in-Unreal-Engine-Editor)
+Next Step: [Creating a Mod in Unreal Engine Editor](Replicating-the-Game-Structure)
