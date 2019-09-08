@@ -20,6 +20,9 @@ where `assetlist.txt` would be used to pack the files back. You still need to mi
 - Replace: `..\..\..\Falcon`
 - Replace all
 
+Here is an example in VSCode:
+![](https://raw.githubusercontent.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/master/Wiki%20Images/assetlist.txt%20find-replace.png)
+
 Run `pack.cmd`, a file `pakchunk3-WindowsNoEditor.pak` should be generated in the folder. If the size of the file shows to have 1 Kb, then it most likely didn't work and you must check your `assetlist.txt` and go over what went wrong.
 
 Next Step: [Verifying and Applying the Mod](Verifying-and-Applying-the-Mod)
