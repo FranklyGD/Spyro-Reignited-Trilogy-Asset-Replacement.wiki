@@ -18,3 +18,11 @@ Open **new_UE4_.locres_import** select .txt file you want to convert. New .locre
 
 
 ## [Create pak file with your modified .locres files](https://github.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/wiki/Creating-the-Pak-File)
+
+### 
+
+Terms: Work in progress
+
+{FD} Jump Button
+
+{@1} {@0} Marks text green
