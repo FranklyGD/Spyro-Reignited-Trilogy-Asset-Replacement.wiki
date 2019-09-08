@@ -7,9 +7,7 @@
 
   * Falcon/Content/Localization/MenuLocalizations for **UI/Portal Text related text**
 
-  * Falcon/Content/Localization/VoiceLocalizationsfor **Voice related text**
-
-Currently it's not possible to import back voice related text
+  * Falcon/Content/Localization/VoiceLocalizationsfor **Voice lines**
 
 ## 1. Converting .locres files:
 Open **new_UE4_.locres_export.exe**, select the file you want to convert. It should generate a new .txt with text included.
