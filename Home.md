@@ -13,7 +13,7 @@ This is in no way in shape or form used to cheat achievements. Since there is no
 Requirements:
 * A copy of Spyro Reignited Trilogy
 * Unreal Engine 4.19.X
-* Some of the simple `.bat`/`.cmd` provided in the repo
+* Some of the simple `.bat`/`.cmd` provided in the repo or the [releases](https://github.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/releases/tag/fp1.0)
 * [Umodel Viewer/Explorer](https://www.gildor.org/en/projects/umodel) - [Github](https://github.com/gildor2/UModel)
 
 If you meet those requirements, you may proceed on to making mods!
