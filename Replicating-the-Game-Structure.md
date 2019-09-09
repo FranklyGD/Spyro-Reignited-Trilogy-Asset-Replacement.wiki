@@ -1,6 +1,22 @@
 Depending on what you want to replace, it must mimic the file pattern of the original source game. In order to do so, you must have the **Umodel Viewer**. This viewer is also helpful to show how the game is organised as well as later on if you want to verify if your mod is being picked up correctly by the game. Use the viewer, make sure the version of Unreal Engine it is trying to read is `4.19` and navigate to your *Spyro Reignited Trilogy* folder. In the viewer, we will be looking at the `Falcon/Plugins` directory. Take note of all the paths of files you want to modify so that you  can mimic it in your Unreal Mod project. 
 
-In the editor, you will need to create a plugin. To do so, go to Edit > Plugins. Click on "New Plugin". Select "Content Only Plugin". Name it to how you see it in the viewer, for example if it is in `CPS1999_Spyro`, name it that. If you already had created your mod content (Models, Textures, Materials), place them in the path you want to replace the files with. Open Unreal Engine Editor and let it load the assets you have moved into it. [The exact import settings we haven't decided on being correct yet] You will notice there will be generated asset files, make sure they are named **exactly** like the ones you are going to replace in the viewer. So if you see in the viewer `SK_CPS1999_Spyro.uasset`, name in the Unreal Engine Editor should be `SK_CPS1999_Spyro`. Majority of the pattern is `file-name.uasset` to Unreal Engine Editor `file-name`. If you are replacing materials, in the viewer should show them in a sub-folder named `Materials`. This means in the plugin, you should have the same `Materials` folder as well if you plan on replacing material. Similar fashion for other resources.
+In the editor, you will need to create a plugin. To do so, go to Edit > Plugins.  
+![](https://raw.githubusercontent.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/master/Wiki%20Images/plugin%20dowpdown-menu.png)
+
+Click on "New Plugin".  
+![](https://raw.githubusercontent.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/master/Wiki%20Images/new%20plugin.png)
+
+Select "Content Only Plugin". Name it to how you see it in the viewer, for example if it is in `CPS1999_Spyro`, name it that. After that, hit "Create Plugin".  
+![](https://raw.githubusercontent.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/master/Wiki%20Images/create%20plugin.png)
+
+Make sure you are on in the plugin's content.  
+![](https://raw.githubusercontent.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/master/Wiki%20Images/check%20current%20folder.png)
+
+If you already had created your mod content (Models, Textures, Materials), place them in the path you want to replace the files with. Open Unreal Engine Editor and let it load the assets you have moved into it.  
+
+You will notice there will be generated asset files, make sure they are named **exactly** like the ones you are going to replace in the viewer. So if you see in the viewer `SK_CPS1999_Spyro.uasset`, name in the Unreal Engine Editor should be `SK_CPS1999_Spyro`.  
+
+Majority of the pattern is `file-name.uasset` to Unreal Engine Editor `file-name`. If you are replacing materials, in the viewer should show them in a sub-folder named `Materials`. This means in the plugin, you should have the same `Materials` folder as well if you plan on replacing material. Similar fashion for other resources.
 
 You can begin finding out how to replace the different types of files in these pages:
 * [Audio](Replacing-Sounds)
