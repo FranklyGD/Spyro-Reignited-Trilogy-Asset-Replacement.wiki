@@ -8,7 +8,7 @@
     - Position: Origin (0.0 XYZ)
     - Scale: Unscaled (1.0 XYZ)
     - Rotation: 90.0 X, 0.0 Y, 0.0 Z
-* Blender FBX Exporter **MUST BE 2.8+**
+* Blender FBX Exporter (Rename the armature to `Armature`)
     - Main
         - Scale: 0.01
         - Only Armature and Mesh
