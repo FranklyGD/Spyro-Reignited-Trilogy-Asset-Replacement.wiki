@@ -15,6 +15,8 @@ This is in no way in shape or form used to cheat achievements. Since there is no
 It is located at: `<Steam Location>\userdata\<user id>\996580\`  
 Copy it and save somewhere you can remember to restore later.**
 
+*This wiki is still a work in progress*
+
 ## Requirements
 * A copy of Spyro Reignited Trilogy
 * Unreal Engine 4.19.X
