@@ -4,7 +4,7 @@ Go to File > Cook Content For Windows.
 ![](https://raw.githubusercontent.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/master/Wiki%20Images/cooking%20option.png)
 
 When that is done, head to this location:  
-`<Project>\Saved\WindowsNoEditor\<Project-Name-Again>\Plugins`
+`<Project>\Saved\Cooked\WindowsNoEditor\<Project-Name-Again>\Plugins`
 
 Copy or cut out the folder and move it into a workspace. In your workspace, you need to recreate the file structure seen in the viewer, starting from Falcon.  
 ![](https://raw.githubusercontent.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/master/Wiki%20Images/mimic%20structure.png)
