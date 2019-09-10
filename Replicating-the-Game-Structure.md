@@ -1,4 +1,8 @@
-Depending on what you want to replace, it must mimic the file pattern of the original source game. In order to do so, you must have the **Umodel Viewer**. This viewer is also helpful to show how the game is organised as well as later on if you want to verify if your mod is being picked up correctly by the game. Use the viewer, make sure the version of Unreal Engine it is trying to read is `4.19` and navigate to your *Spyro Reignited Trilogy* folder. In the viewer, we will be looking at the `Falcon/Plugins` directory. Take note of all the paths of files you want to modify so that you  can mimic it in your Unreal Mod project. 
+Depending on what you want to replace, it must mimic the file pattern of the original source game. In order to do so, you must have the **Umodel Viewer**. This viewer is also helpful to show how the game is organized as well as later on if you want to verify if your mod is being picked up correctly by the game.
+
+Tutorials on how to use the viewer in general can be found [here](https://www.gildor.org/en/projects/umodel/tutorials).
+
+When you use the viewer, make sure the version of Unreal Engine it is trying to read is `4.19` and navigate to your *Spyro Reignited Trilogy* folder. In the viewer, we will be looking at the `Falcon/Plugins` directory. Take note of all the paths of files you want to modify so that you  can mimic it in your Unreal Mod project. 
 
 In the editor, you will need to create a plugin. To do so, go to Edit > Plugins.  
 ![](https://raw.githubusercontent.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/master/Wiki%20Images/plugin%20dowpdown-menu.png)
