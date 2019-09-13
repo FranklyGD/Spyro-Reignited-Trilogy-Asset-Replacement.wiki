@@ -4,6 +4,12 @@ Tutorials on how to use the viewer in general can be found [here](https://www.gi
 
 When you use the viewer, make sure the version of Unreal Engine it is trying to read is `4.19` and navigate to your *Spyro Reignited Trilogy* folder. In the viewer, we will be looking at the `Falcon/Plugins` directory. Take note of all the paths of files you want to modify so that you  can mimic it in your Unreal Mod project. 
 
+## Identifying a plugin
+Plugins in *Spyro: Reignited Trilogy* can be easily identified by whether a directory only contains one sub-directory named `Content`  
+![](https://raw.githubusercontent.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/master/Wiki%20Images/plugin%20identification.png)
+
+
+## Creating the plugin
 In the editor, you will need to create a plugin. To do so, go to Edit > Plugins.  
 ![](https://raw.githubusercontent.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/master/Wiki%20Images/plugin%20dowpdown-menu.png)
 
