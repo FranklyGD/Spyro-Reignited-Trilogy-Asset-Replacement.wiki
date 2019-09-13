@@ -8,7 +8,6 @@ When you use the viewer, make sure the version of Unreal Engine it is trying to 
 Plugins in *Spyro: Reignited Trilogy* can be easily identified by whether a directory only contains one sub-directory named `Content`  
 ![](https://raw.githubusercontent.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/master/Wiki%20Images/plugin%20identification.png)
 
-
 ## Creating the plugin
 In the editor, you will need to create a plugin. To do so, go to Edit > Plugins.  
 ![](https://raw.githubusercontent.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/master/Wiki%20Images/plugin%20dowpdown-menu.png)
@@ -24,10 +23,12 @@ Make sure you are on in the plugin's content.
 
 If you have not already created any content for replacing certain aspects of the game, there are some sub-tutorials on how to make those.
 
-You can begin finding out how to replace the different types of files in these pages:
+You can begin finding out how to make the different types of files in these pages:
 * [Audio](Replacing-Sounds)
 * [Localizations](Replacing-Localization-Files)
 * More later...
+
+Despite being different types, many of these assets follow the same steps for replacements to produce the desired outcome.
 
 If you already had created your mod content (Models, Textures, Materials), place them in the path you want to replace the files with. Open Unreal Engine Editor and let it load the assets you have moved into it.  
 
