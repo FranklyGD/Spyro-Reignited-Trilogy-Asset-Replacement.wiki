@@ -20,3 +20,5 @@ Scales the eye texture (possibly unused)
 ## Usage
 
 ![](https://raw.githubusercontent.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/master/Wiki%20Images/material%20spyro-eye.png)
+
+# Spyro's Flame
