@@ -32,6 +32,10 @@ Despite being different types, many of these assets follow the same steps for re
 
 If you already had created your mod content (Audio, Models, Textures, etc.), place them in the path you want to replace the files with. Either place them in the directory of the project folder via File Explorer and import them later or have an open Unreal Engine Editor and drag it into the Content Browser of the correct directory to let it load the assets you have moved into it. Other content such as materials, map layouts, and blueprints can be made within the Unreal Engine Editor.
 
+>Quick heads up when moving assets around in the content browser. Sometimes assets that have pointed to those that have been moved seem fine but after being cooked and shown in game, they seem to lose the link.
+>
+>When moving them around, after they have been moved, clear the reference by *Right Click > Clear* to the assets and re-add them to refresh the link.
+
 You will notice there will be generated asset files in Unreal Engine Editor's content browser, make sure they are named **exactly** like the ones you are going to replace in the viewer. So if you see in the viewer `SK_CPS1999_Spyro.uasset`, name in the Unreal Engine Editor should be `SK_CPS1999_Spyro`.
 
 Majority of the pattern is `file-name.uasset` seen in Umodel Viewer to Unreal Engine Editor `file-name` of the approprite asset type.
