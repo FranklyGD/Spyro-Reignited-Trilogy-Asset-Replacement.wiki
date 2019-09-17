@@ -21,4 +21,21 @@ Scales the eye texture (possibly unused)
 
 ![](https://raw.githubusercontent.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/master/Wiki%20Images/material%20spyro-eye.png)
 
+# Spyro's Cheat Colors
+
+## Material
+
+* Falcon\Plugins\Characters\Player\CPS1999_Spyro\Content\Materials\MI_CPS1999_Spyro_Greyscale
+
+## Parameters
+There are several Parameters used in the material, but only one is edited at runtime.
+
+* `Tint Color`
+Determines the tint of the cheat color. This is changed by the engine.
+
+## Usage
+
+![](https://raw.githubusercontent.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/master/Wiki%20Images/material_spyro_cheats.png)
+
 # Spyro's Flame
+In progress...
