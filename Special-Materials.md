@@ -30,7 +30,7 @@ Scales the eye texture (possibly unused)
 ## Parameters
 There are several Parameters used in the material, but only one is edited at runtime.
 
-* `Tint Color`
+* `Tint Color`  
 Determines the tint of the cheat color. This is changed by the engine.
 
 ## Usage
