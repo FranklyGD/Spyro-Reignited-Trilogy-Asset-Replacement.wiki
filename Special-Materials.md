@@ -25,7 +25,8 @@ Scales the eye texture (possibly unused)
 
 ## Material
 
-* Falcon\Plugins\Characters\Player\CPS1999_Spyro\Content\Materials\MI_CPS1999_Spyro_Greyscale
+* Falcon\Plugins\Characters\Player\CPS1999_Spyro\Content\Materials
+    * `MI_CPS1999_Spyro_Greyscale`
 
 ## Parameters
 There are several Parameters used in the material, but only one is edited at runtime.
