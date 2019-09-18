@@ -5,6 +5,10 @@
 * [Audiokinetic Wwise](https://www.audiokinetic.com/download/)
 * [.BNK extractor - bnkextr.exe](https://github.com/eXpl0it3r/bnkextr/releases) (optional)
 
+# Work in progress sound indexing sheet:
+Feel free to add comments to undiscovered ones.
+
+https://docs.google.com/spreadsheets/d/1GpFxvt7E2eYGw-9fZ7xk63wQ89TdLnQDB2QbTzdaaZo/edit#gid=1427572063
 
 
 ## Finding sound files:
