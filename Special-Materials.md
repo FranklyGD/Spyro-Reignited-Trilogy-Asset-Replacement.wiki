@@ -59,5 +59,4 @@ Particle color is read from the particle system. This can be ignored and overwri
 
 ## Usage
 
-(Example is for MI_VFX_Spyro_Flames_Animated but the others are similar)
-(screenshot to be added)
+![](https://raw.githubusercontent.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/master/Wiki%20Images/material_spyro_flame.png)
