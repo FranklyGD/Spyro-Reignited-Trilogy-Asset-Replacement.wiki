@@ -21,6 +21,7 @@ Scales the eye texture (possibly unused)
 
 ![](https://raw.githubusercontent.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/master/Wiki%20Images/material%20spyro-eye.png)
 
+***
 # Spyro's Cheat Colors
 
 ## Material
@@ -38,5 +39,25 @@ Determines the tint of the cheat color. This is changed by the engine.
 
 ![](https://raw.githubusercontent.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/master/Wiki%20Images/material_spyro_cheats.png)
 
+***
 # Spyro's Flame
-In progress...
+Spyro's flame breath has a few different scattered materials referenced in a particle system. Some of the materials are shared between multiple particle systems (such as for the power up breaths) so changing them will change them in multiple places. The only way to prevent this is to modify the particle system itself.
+
+## Materials
+
+* Falcon\Plugins\VFX_Spryo\Content\Shared\Materials\Fire
+    * `MI_VFX_fireSprite_03`
+* Falcon\Plugins\VFX_Spryo\Content\Shared\Particles\Characters\Spyro\FlameThrower
+    * `MI_VFX_Spyro_Flame_Trail_Solid`
+    * `MI_VFX_Spyro_FlameStreak`
+    * `MI_VFX_Spyro_Flames_Animated`
+
+## Input Data
+
+* `Particle Color`
+Particle color is read from the particle system. This can be ignored and overwritten, however some data (such as randomized or changing colors) will be lost and has to be recreated in the materials.
+
+## Usage
+
+(Example is for MI_VFX_Spyro_Flames_Animated but the others are similar)
+(screenshot to be added)
