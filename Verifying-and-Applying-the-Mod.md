@@ -1,5 +1,5 @@
-Move the new `.pak` file into the *Spyro: Reignited Trilogy* folder, specifically `./Falcon/Content/Paks`
-Rename the file into the next in the pattern `pakchunk#-WindowsNoEditor.pak`, there should already be 3 of them so to add yours just have `pakchunk3-WindowsNoEditor.pak`  (Already default). You can go further and add a suffix to the file for easy identification of mods `pakchunk#-WindowsNoEditor-<your suffix label>.pak`, this `pakchunk#-WindowsNoEditor` always needs to exist in the beginning.
+Move the generated `.pak` file into the *Spyro: Reignited Trilogy* folder, specifically `./Falcon/Content/Paks/~mods`
+Rename the file to however you like to fit what the purpose of the mod is.
 
 This doesn't ruin the game's integrity. However if the steps are done wrong and you open your game with the new `.pak` file, 2 things could happen:
 
