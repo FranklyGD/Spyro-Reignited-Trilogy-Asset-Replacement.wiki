@@ -24,6 +24,7 @@ Make sure you are on in the plugin's content.
 If you have not already created any content for replacing certain aspects of the game, there are some sub-tutorials on how to make those.
 
 You can begin finding out how to make the different types of files in these pages:
+* [Mesh](Replacing-Mesh)
 * [Audio](Replacing-Sounds)
 * [Localizations](Replacing-Localization-Files)
 * More later...
