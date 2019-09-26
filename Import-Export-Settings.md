@@ -1,22 +1,29 @@
-* 3ds Max 2019 PSK Importer ([Download Here](https://www.gildor.org/projects/unactorx))
+## 3DS Max 2019
+* PSK Importer ([Download Here](https://www.gildor.org/projects/unactorx))
     - Settings
         - Default (You don't need to change anything)
-* 3ds Max 2019 FBX Exporter
+* FBX Exporter
     - Settings
         - Default (You don't need to change anything)
-* Mesh/Armature [Blender] (Only Root Object)
+
+## Blender
+* PSK Importer ([Download Here](https://github.com/Befzz/blender3d_import_psk_psa))
+    - Settings
+        - Default (You don't need to change anything)
+* Mesh/Armature (Only Root Object)
     - Position: Origin (0.0 XYZ)
     - Scale: Unscaled (1.0 XYZ)
-    - Rotation: 90.0 X, 0.0 Y, 0.0 Z
-* Blender FBX Exporter (Rename the armature to `Armature`)
+    - Rotation: Unrotated (0.0 XYZ)
+* FBX Exporter (If there is an armature, make sure it is named `Armature`)
     - Main
         - Scale: 0.01
         - Only Armature and Mesh
-        - !Experimental! Apply Transform: Enabled
     - Geometry
-        - Apply Modifiers: Enabled
+        - Apply Modifiers: Enabled (Only needed if there are extra modifiers than Armature)
         - Smoothing: Face
         - Tangent Space: Enabled
+
+## Unreal
 * Unreal FBX Importer
     - Mesh
         - Skeletal Mesh: Enabled
