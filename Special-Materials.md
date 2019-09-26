@@ -1,5 +1,7 @@
 These materials contain parameters that are controlled by the game internally. You may choose to use them in order for the material to work properly, or ignore them. All usages shown are basic just to show how they are related to the material's purpose.
 
+Not all are discovered as this is a growing list. If you happen to find parameters to a material and would like to share, please let us know!
+
 # Spyro's Eyes
 
 ## Materials
