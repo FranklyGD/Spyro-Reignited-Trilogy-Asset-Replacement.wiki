@@ -22,7 +22,8 @@
         - Apply Modifiers: Enabled (Only needed if there are extra modifiers than Armature)
         - Smoothing: Face
         - Tangent Space: Enabled
-
+    - Armatures
+        - Add Leaf Bones: Disabled
 ## Unreal
 * Unreal FBX Importer
     - Mesh
