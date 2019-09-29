@@ -92,7 +92,7 @@
 |enablecheats			|`0-1`				|Cheats										|
 |debugcameratoggle		|					|Enable debug camera						|
 |teleport				|					|Teleports character to where camera looks	|
-|summon|				|bpname_c			|Summons the typed blueprint				|
+|summon					|bpname_c			|Summons the typed blueprint				|
 
 ### ShowDebug TYPE Command
 Usage: ShowDebug NONE or ShowDebug CAMERA
