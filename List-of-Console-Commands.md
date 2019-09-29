@@ -87,7 +87,7 @@
 |                       |Values          	|Effect                       			    |
 |-----------------------|-------------------|-------------------------------------------|
 |open					|ip or level name	|Connect to given ip or opens a level		|
-|streammap				|level name			|Loads typed name without unloading current level|
+|streammap				|level name			|Loads typed level without unloading current level|
 |fov					|`0-360`			|Field of View								|
 |enablecheats			|`0-1`				|Cheats										|
 |debugcameratoggle		|					|Enable debug camera						|
@@ -96,14 +96,9 @@
 
 ### ShowDebug TYPE Command
 Usage: ShowDebug NONE or ShowDebug CAMERA
+
 |TYPE                   |Effect          	
 |-----------------------|-------------------		|
 |NONE					|Shows basic informaton		|
 |CAMERA					|Camera position, fov, angle|
-
-
-
-
-
-
-
+|RESET					|Disables the command		|
