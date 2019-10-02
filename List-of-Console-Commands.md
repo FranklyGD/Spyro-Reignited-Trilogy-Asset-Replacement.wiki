@@ -90,7 +90,7 @@
 |streammap				|level name			|Loads typed level without unloading current level|
 |fov					|`0-360`			|Field of View								|
 |enablecheats			|`0-1`				|Cheats										|
-|debugcameratoggle		|					|Enable debug camera						|
+|ToggleDebugCamera		|					|Enable debug camera						|
 |teleport				|					|Teleports character to where camera looks	|
 |summon					|bpname_c			|Summons the typed blueprint				|
 
