@@ -30,7 +30,7 @@ Open **new_UE4_.locres_import** select .txt file you want to convert. New .locre
 
 ### 
 
-Terms: Work in progress
+Terms used in localization: Work in progress
 
 {FD} Jump Button
 
