@@ -2,9 +2,18 @@
 * Text editor of your choice
 * [New .locres tool](https://zenhax.com/download/file.php?id=4318&sid=48a744bc75ac9c408033be591eb78998) [from ZenHAX](https://zenhax.com/viewtopic.php?t=1022)
 
-## Finding localization files:
-* Extract pakchunk0-WindowsNoEditor.pak and navigate to 
+## Extracting the pak and finding sound files:
 
+* [Download QuickBMS](https://aluigi.altervista.org/papers/quickbms.zip) And [script needed for extracting the paks](https://aluigi.altervista.org/bms/unreal_tournament_4.bms) 
+
+* Extract both of them into the same folder. Location doesn't matter.
+
+* Drag and drop **unreal_tournament_4.bms** to **quickbms_4gb_files.exe** 
+
+  * Select **pakchunk0-WindowsNoEditor.pak** located in **STEAM_INSTALL_LOCATION\steamapps\common\Spyro Reignited Trilogy\Falcon\Content\Paks**
+
+
+## Localization file locations:
   * Falcon/Content/Localization/MenuLocalizations for **UI/Portal Text related text**
 
   * Falcon/Content/Localization/VoiceLocalizationsfor **Voice lines**
