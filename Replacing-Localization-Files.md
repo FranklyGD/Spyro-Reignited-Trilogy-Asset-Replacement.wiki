@@ -2,7 +2,7 @@
 * Text editor of your choice
 * [New .locres tool](https://zenhax.com/download/file.php?id=4318&sid=48a744bc75ac9c408033be591eb78998) [from ZenHAX](https://zenhax.com/viewtopic.php?t=1022)
 
-## Extracting the pak and finding sound files:
+## Extracting the pak and finding localization files:
 
 * [Download QuickBMS](https://aluigi.altervista.org/papers/quickbms.zip) And [script needed for extracting the paks](https://aluigi.altervista.org/bms/unreal_tournament_4.bms) 
 
