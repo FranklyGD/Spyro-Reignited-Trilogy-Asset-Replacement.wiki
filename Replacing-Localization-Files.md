@@ -16,7 +16,7 @@
 ## Localization file locations:
   * Falcon/Content/Localization/MenuLocalizations for **UI/Portal Text related text**
 
-  * Falcon/Content/Localization/VoiceLocalizationsfor **Voice lines**
+  * Falcon/Content/Localization/VoiceLocalizations for **Voice lines**
 
 ## 1. Converting .locres files:
 Open **new_UE4_.locres_export.exe**, select the file you want to convert. It should generate a new .txt with text included.
