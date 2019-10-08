@@ -1,20 +1,20 @@
 [Home](Home)
 
-### General Mod Workflow
+## General Mod Workflow
 
 
 [Game Structure](Replicating-the-Game-Structure)  
 [Packing Paks](Creating-the-Pak-File)  
 [Running the Mod](Verifying-and-Applying-the-Mod)
 
-### Replacing Assets
+## Replacing Assets
 
 [Mesh](Replacing-Mesh)  
 [Audio](Replacing-Sounds)  
 [Levels](Replacing-Levels)  
 [Localizations](Replacing-Localization-Files)  
 
-### Useful Information
+## Useful Information
 
 [Common File Locations](Common-File-Locations)  
 [I/O Settings](Import-Export-Settings)  
