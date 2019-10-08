@@ -16,9 +16,9 @@
 
 ### Useful Information
 
-[Common File Locations](Common-File-Locations)
+[Common File Locations](Common-File-Locations)  
 [I/O Settings](Import-Export-Settings)  
 [Console Commands](List-of-Console-Commands)  
-[Texture Info](Texture-Info)
-[Special Materials](Special-Materials)
-[Socket Names](Socket-Names)
+[Texture Info](Texture-Info)  
+[Special Materials](Special-Materials)  
+[Socket Names](Socket-Names)  
