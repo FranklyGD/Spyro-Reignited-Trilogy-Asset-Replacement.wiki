@@ -33,7 +33,7 @@ Information:https://docs.unrealengine.com/en-US/Engine/Content/Types/SkeletalMes
 |---------------------------|----------|
 |socket_Muzzle              |Bullet exit location|
 
-# SKEL_CES1071_MachineGunner
+# SKEL_CPS3339_Sheila_Skeleton
 |Socket Name 				|Function  |
 |---------------------------|----------|
 |kick||
@@ -44,6 +44,20 @@ Information:https://docs.unrealengine.com/en-US/Engine/Content/Types/SkeletalMes
 |L_ballSocket||
 |groundPound2||
 
-
-
-
+|Socket Name 				|Function  |
+|---------------------------|----------|
+# SKEL_CPS1999_Spyro
+|socket_head||
+|socket_hand_f_l||
+|socket_wing_index_04_l||
+|socket_wing_index_04_r||
+|socket_hand_f_r||
+|socket_neck_01||
+|socket_foot_b_l||
+|socket_foot_b_r||
+|socket_pelvis||
+|socket_spine_04||
+|socket_WingBase||
+|socket_BackAttach_Lower||
+|socket_BackAttach_Upper||
+|rootSocket||
