@@ -48,6 +48,7 @@ Information:https://docs.unrealengine.com/en-US/Engine/Content/Types/SkeletalMes
 # SKEL_CPS1999_Spyro
 |Socket Name 				|Function  |
 |---------------------------|----------|
+|socket_fire_muzzle||
 |socket_head||
 |socket_hand_f_l||
 |socket_wing_index_04_l||
