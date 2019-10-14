@@ -44,9 +44,10 @@ Information:https://docs.unrealengine.com/en-US/Engine/Content/Types/SkeletalMes
 |L_ballSocket||
 |groundPound2||
 
+
+# SKEL_CPS1999_Spyro
 |Socket Name 				|Function  |
 |---------------------------|----------|
-# SKEL_CPS1999_Spyro
 |socket_head||
 |socket_hand_f_l||
 |socket_wing_index_04_l||
