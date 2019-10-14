@@ -33,6 +33,17 @@ Information:https://docs.unrealengine.com/en-US/Engine/Content/Types/SkeletalMes
 |---------------------------|----------|
 |socket_Muzzle              |Bullet exit location|
 
+# SKEL_CES1071_MachineGunner
+|Socket Name 				|Function  |
+|---------------------------|----------|
+|kick||
+|groundPound||
+|socket_head||
+|L_attach||
+|R_ballSocket||
+|L_ballSocket||
+|groundPound2||
+
 
 
 
