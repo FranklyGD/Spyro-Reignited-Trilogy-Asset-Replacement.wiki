@@ -1,0 +1,1 @@
+The wiki is not complete and will occasionally update upon new discoveries or better methods found for the workflow of modding. If there are any issues with the instructions or would like to add something useful to the wiki, please let us know in the [*Mod the Dragon* Discord](https://discord.gg/X9Ngrgg).
