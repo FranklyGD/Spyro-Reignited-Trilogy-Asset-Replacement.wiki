@@ -31,8 +31,8 @@ Information:https://docs.unrealengine.com/en-US/Engine/Content/Types/SkeletalMes
 |socket_fire_muzzle||
 |socket_head||
 |socket_hand_f_l||
-|socket_wing_index_04_l||
-|socket_wing_index_04_r||
+|socket_wing_index_04_l|Wind trail particle|
+|socket_wing_index_04_r|Wind trail particle|
 |socket_hand_f_r||
 |socket_neck_01||
 |socket_foot_b_l||
