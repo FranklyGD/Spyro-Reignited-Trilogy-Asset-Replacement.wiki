@@ -62,3 +62,19 @@ Particle color is read from the particle system. This can be ignored and overwri
 ## Usage
 
 ![](https://raw.githubusercontent.com/FranklyGD/Spyro-Reignited-Trilogy-Asset-Replacement/master/Wiki%20Images/material_spyro_flame.png)
+
+
+# Sparx's Color Change
+## Material And Texture Location
+* Material:
+    * Falcon/Plugins/Characters/Player/CPS1194_SparxNew/Content/Materials/MI_CPS1194_Sparx_Body
+* Textures:
+    * Falcon/Plugins/Characters/Player/CPS1194_SparxNew/Content/Textures/T_CPS1194_SparxNew_C
+    * Falcon/Plugins/Characters/Player/CPS1194_SparxNew/Content/Textures/T_CPS1194_SparxNew_C_Blue
+    * Falcon/Plugins/Characters/Player/CPS1194_SparxNew/Content/Textures/T_CPS1194_SparxNew_C_Green
+
+## Parameters
+Create **TextureSampleParameter2D** and name it `Diffuse Map`, this will be the main texture that controls Sparx's color, use full health texture as default.
+
+## Usage
+![](https://cdn.discordapp.com/attachments/620242471795818507/670772515500589056/66d1dd2a8fc093d679ba6e5761e2e4d6.png)
