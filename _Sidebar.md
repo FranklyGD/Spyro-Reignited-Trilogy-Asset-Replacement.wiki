@@ -19,6 +19,6 @@
 [Common File Locations](Common-File-Locations)  
 [I/O Settings](Import-Export-Settings)  
 [Console Commands](List-of-Console-Commands)  
-[Texture Info](Texture-Info)  
+[Texture Info](Unreal-Engine-Glossary)  
 [Special Materials](Special-Materials)  
 [Socket Names](Socket-Names)  
